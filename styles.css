@@ -217,3 +217,15 @@ h1 { margin-bottom: 12px; font-size: clamp(50px, 8.5vw, 110px); line-height: 0.9
   .footer-links { align-items: flex-start; flex-direction: column; gap: 12px; }
 }
 
+
+/* Contact */
+.support-section { padding-top: 72px; padding-bottom: 72px; text-align: center; }
+.support-section .section-intro { margin: 0 auto; }
+.support-section .section-intro > p:not(.eyebrow) { color: var(--muted); font-size: 18px; }
+.support-mail { max-width: 100%; margin-top: 24px; overflow-wrap: anywhere; }
+.support-mail svg { fill: none; }
+
+/* Easier to read: a deeper garden band, no single letters on a last line */
+.garden-band { background-image: linear-gradient(rgba(18, 78, 92, .74), rgba(18, 78, 92, .74)), url("assets/hero-garden.png"); }
+h2, .section-intro p, .release-band p { text-wrap: balance; }
+:lang(ja) { word-break: auto-phrase; }
