@@ -3,7 +3,7 @@ const translations = {
     brand: "ブレスガーデン", navExperience: "体験", navGarden: "ガーデン", 
     heroEyebrow: "呼吸で育つ、わたしだけの庭", heroTitle: "ブレスガーデン", heroTagline: "1分から、心に花を。",
     heroLead: "忙しい毎日に、何もしない休息を。こきゅるんと呼吸を整えるたび、あなたの庭に花が咲きます。",  learnMore: "アプリについて", experienceEyebrow: "毎日の小さな休息",
-    experienceTitle: "呼吸した時間が、目に見えるやすらぎになる。", experienceLead: "1分から始められます。続けるほど、3分から20分までの長い呼吸も選べるようになります。",
+    experienceTitle: "呼吸した時間が、目に見えるやすらぎになる。", experienceLead: "1分か3分から始められます。続けるほど、5分から20分までの長い呼吸も選べるようになります。",
     screenAlt: "ブレスガーデンの庭の画面", featureBreathTitle: "こきゅるんと呼吸", featureBreathBody: "動きと音楽が「吸う・止める・吐く」をやさしく案内。画面を見続けなくても呼吸できます。",
     featureGardenTitle: "呼吸で庭が育つ", featureGardenBody: "続けた日々が花になり、節目には虫や鳥が訪れます。休んでも花は枯れません。",
     featureJournalTitle: "気持ちを一言だけ", featureJournalBody: "呼吸後の気分を短く記録。書きたい日だけ使える、負担にならないジャーナルです。",
